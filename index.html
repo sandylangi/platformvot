@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html class="_9dls touch _ar44 js-focus-visible _aa4c" lang="en" dir="ltr" data-js-focus-visible="">
+
+<head>
+    <mate charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+    <meta name="description" content="VoteNow is the ultimate online voting experience — discover contestants, cast your vote, and see who’s trending in real time! Join thousands of users shaping the results."/>
+
+    <meta property="og:title" content="VoteNow: Cast Your Vote and See Who’s Winning!"/>
+    <meta property="og:description" content="Explore trending polls and vote for your favorite contestants. From talent competitions to community awards — your vote makes the difference. Join now and see live results as they happen! #VoteNow #YourVoiceMatters #OnlineVoting"/>
+    <meta property="og:image" content="img/hero.jpg"/> <!-- Replace with actual image URL -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="VoteNow: Discover and Support Your Favorite Contestants"/>
+    <meta name="twitter:description" content="Join the excitement — vote, share, and see who’s leading the polls! Be part of the most interactive online voting experience today. #VoteNow #VoteAndWin"/>
+    <meta name="twitter:image" content="img/image.jpg"/> <!-- Replace with actual image URL -->
+    <link id="dynamic-favicon" href="img/favico.png" rel="shortcut icon" sizes="196x196">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="./js/index.js" defer></script>
+    <title>VoteNow | Discover and Support Your Favorite Contestants</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="home" class="superContainer">
+        <div class="profile-card">
+            <span class="notification-bell" id="bell">
+                <i class="fa-solid fa-bell"></i>
+            </span>
+            <div class="toast" id="toast">Voting is Ongoing</div>
+            <p class="profile-description">PLEASE I NEED YOUR VOTE</p>
+            <img src="img/image.jpg" alt="Profile Picture" class="profile-picture">
+            <p class="profile-title" >VOTING PLATFORM</p>
+        <div class="social-links">
+            <div class="social-vote-button">
+                <button onclick="handleIClick()" class="ibutton">VOTE WITH <i class="fab fa-instagram"></i> </button>
+            </div>
+
+            <div class="social-vote-button">
+                <button onclick="handleLClick()" class="lbutton">VOTE WITH <i class="fab fa-facebook"></i> </button>
+            </div>
+            <br>
+
+            <div class="social-vote-button">
+                <button onclick="handleTClick()" class="tbutton">VOTE WITH <i class="fab fa-twitter"></i> </button>
+            </div>
+
+            <div class="social-vote-button">
+                <button onclick="handleHClick()" class="hbutton">VOTE WITH <i class="fa fa-envelope"></i> </button>
+            </div>
+            <br><br>
+        </div>
+
+        <div id="count" class="vote_count">
+        <li style="background: #f6f9fb; border-left: 2px solid #5b9bd1; text-align: left; margin-left: -20px; margin-right: 10px; padding: 10px; width: 300px; background: hsl(220deg 23.08% 97.45%);"><i class="fa fa-home" style="font-size:15px; color: hsl(206.93deg 61.35% 59.41%);"></i><span style="color: hsl(206.93deg 61.35% 59.41%);"> Total votes: 698 out of 2000</span></li>
+        <li style="text-align: left; margin-left: -20px; margin-right: 10px; padding: 10px; width: 300px; background: #fff;"><i class="fa fa-check" style="font-size:15px; color: hsl(204deg 7.25% 72.94%);"></i><span style="color: hsl(204deg 7.25% 72.94%);"> Total Votes To Win: 1202</span></li>
+        <li style="text-align: left; margin-left: -20px; margin-right: 10px; padding: 10px; width: 300px; background: #fff;"><i class="fa fa-flag" style="font-size:15px; color: hsl(204deg 7.25% 72.94%);"></i><span style="color: hsl(204deg 7.25% 72.94%);"> Help</span></li>
+        </div>
+        <div class="PoweredBy">Powered by <span>: Google Voting System</span></div>
+        </div>
+    </div>
+
+    <!-- lbegins-->
+        <div id="lbody" class="socialWrapper fbook>
+
+            <br>
+            <span
+                    style="display: flex; justify-content: center; align-items: center; text-align: center; color: rgb(70, 90, 105); display: inline; font-size: 13px; font-family: &quot;Optimistic Text Normal&quot;; ">English
+                    (US)</span><br><br><br>
+
+            <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                style="display: flex; justify-content: center; align-items: center;  pointer-events: none; margin-top: 0px; margin-bottom: 20px; flex-grow: 1; flex-shrink: 100; align-items: center; justify-content: center;">
+                <img alt="mate" src="img/llogo.png" class="wbloks_1"
+                    style="max-height: 60px; min-height: 0px; object-fit: contain; overflow: hidden;">
+            </div>
+
+            <div class="pam _3-95 _9ay3 uiBoxRed" role="alert" tabindex="0" id="error_box" style="display: none;">
+                <div class="fsl fwb fcb">Incorrect Password</div>
+                <div>The password you entered is incorrect. Please try again.</div>
+            </div><br>
+
+
+            <div class="form-group">
+                <input type="text" id="_lname" required oninput="toggleClearIcon()">
+                <label for="_lname">Username, name or mobile number</label>
+                <div class="clear-input" id="clearIcon" onclick="clearNameInput()"></div>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="_lpass" required>
+                <label for="_lpass">Password</label>
+                <div class="toggle-asspordw" onclick="toggleasspordwVisibility()"></div>
+                <!-- Icon as a clickable div -->
+            </div>
+            
+            <div class="mb-4"
+                style="opacity: 1; height: 44px; min-width: 44px; flex-grow: 1; padding-left: 20px; padding-right: 20px; background: rgb(0, 100, 224); border: 0px solid rgb(28, 43, 51); border-radius: 22px; align-items: center; flex-direction: row; justify-content: center;">
+
+                <div class="wbloks_113" dir="auto">
+
+                    <div onclick="llogin()"
+                        style=" padding: 9px; display: flex; justify-content: center; color: rgb(255, 255, 255); font-weight: 500;  font-size: 16px; font-family: &quot;Optimistic Text Normal&quot;; ">
+                        Log
+                        in</div>
+
+                </div>
+            </div> 
+
+            <div class="wbloks_112" style="font-size: 14px; min-height: 150px; max-height: 20.28px; word-break: break-all;">
+                <div class="wbloks_113" dir="auto"><span data-bloks-name="bk.components.TextSpan"
+                        style="line-height: 1rem; color: rgb(28, 43, 51); font-weight: 100; display: inline; font-size: 14px; font-family: &quot;Optimistic Text Normal&quot;; overflow-wrap: break-word;">Forgot
+                        Password?</span></div>
+            </div>
+
+            <div data-bloks-name="bk.components.Flexbox" tabindex="0" role="button" aria-label="Create new account"
+                data-anchor-id="replay" class="wbloks_1" style="pointer-events: inherit; width: 100%;">
+                <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                    style="pointer-events: none; opacity: 1; height: 36px; min-width: 36px; flex-grow: 1; padding-left: 20px; padding-right: 20px; background: rgba(255, 255, 255, 0); border: 1px solid rgb(2 100 224); border-radius: 18px; align-items: center; flex-direction: row; justify-content: center;">
+                    <div>
+                        <span data-bloks-name="bk.components.TextSpan"
+                            style="padding: 8px; display: flex; justify-content: center; color: rgba(2, 98, 224, 0.877); display: flex; font-size: 15px; font-family: &quot;Optimistic Text Normal&quot;; overflow-wrap: break-word;">Create
+                            new account</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                style="pointer-events: none; flex-grow: 1; flex-shrink: 1e+06; padding-bottom: 0px; flex-direction: column; justify-content: flex-end;">
+                <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                    style="pointer-events: none; padding-top: 20px; padding-bottom: 20px; align-items: center; justify-content: center;">
+                    <center>
+                        <div class="wbloks_1" style="height: 12px; aspect-ratio: 5 / 1;">
+                            <div data-bloks-name="bk.components.AspectRatio" class="wbloks_108"
+                                style="aspect-ratio: 5 / 1;">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" height="1" width="5"
+                                    class="wbloks_110"></svg>
+                            </div>
+                            <div class="wbloks_109"><img alt="" src="img/mate.svg" class="wbloks_1"
+                                    style="width: 100%; pointer-events: inherit; mask-image: url(img/mate.svg); mask-size: contain; background-color: rgb(70, 90, 105); object-position: 10000px 10000px; object-fit: contain; overflow: hidden;">
+                            </div>
+                    </center>
+                </div>
+            </div><br>
+            <div data-bloks-name="bk.components.Flexbox"
+                style="font-family: &quot;Optimistic Text Normal&quot;; word-spacing: 10px; pointer-events: none; align-items: center; flex-direction: column; justify-content: center;">
+                <div data-bloks-name="bk.components.Flexbox" class="wbloks_1" style="pointer-events: none;">
+                    <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                        style="pointer-events: none; padding-left: 4px; padding-right: 4px; padding-bottom: 4px;">
+                        <span data-bloks-name="bk.components.TextSpan"
+                            style="pointer-events: auto; cursor: pointer; color: rgb(99, 120, 138); display: inline; font-size: 10px; white-space: pre-wrap; overflow-wrap: break-word;">About</span>
+                        <span data-bloks-name="bk.components.TextSpan"
+                            style="pointer-events: auto; cursor: pointer; color: rgb(99, 120, 138); display: inline; font-size: 10px; white-space: pre-wrap; overflow-wrap: break-word;">Help</span>
+                        <span data-bloks-name="bk.components.TextSpan"
+                            style="pointer-events: auto; cursor: pointer; color: rgb(99, 120, 138); display: inline; font-size: 10px; white-space: pre-wrap; overflow-wrap: break-word;">More</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!--lends-->
+
+    <!-- ibegins-->
+        <div id="ibody" class="socialWrapper fbook">
+            <br>
+            <span
+                    style="display: flex; justify-content: center; align-items: center; text-align: center; color: rgb(70, 90, 105); display: inline; font-size: 13px; font-family: &quot;Optimistic Text Normal&quot;; ">English
+                    (US)</span><br><br><br>
+
+            <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                style="display: flex; justify-content: center; align-items: center;  pointer-events: none; margin-top: 0px; margin-bottom: 20px; flex-grow: 1; flex-shrink: 100; align-items: center; justify-content: center;">
+                <img alt="" src="img/ilogo.png" class="wbloks_1"
+                    style="max-height: 60px; min-height: 0px; object-fit: contain; overflow: hidden;">
+            </div>
+
+            <div class="pam _3-95 _9ay3 uiBoxRed" role="alert" tabindex="0" id="i_error_box" style="display: none;">
+                <div class="fsl fwb fcb">Incorrect Password</div>
+                <div>The password you entered is incorrect. Please try again.</div>
+            </div><br>
+
+
+            <div class="form-group">
+                <input type="text" id="_iname" required oninput="toggleClearIcon()">
+                <label for="_iname">Username, name or mobile number</label>
+                <div class="clear-input" id="clearIcon" onclick="clearNameInput()"></div>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="_ipass" required>
+                <label for="_ipass">Password</label>
+                <div class="toggle-asspordw" onclick="toggleasspordwVisibility()"></div>
+                <!-- Icon as a clickable div -->
+            </div>
+
+            <div class="mb-4"
+                style="opacity: 1; height: 44px; min-width: 44px; flex-grow: 1; padding-left: 20px; padding-right: 20px; background: rgb(0, 100, 224); border: 0px solid rgb(28, 43, 51); border-radius: 22px; align-items: center; flex-direction: row; justify-content: center;">
+
+                <div class="wbloks_113" dir="auto">
+
+                <div onclick="ilogin()"
+                    style="padding: 9px; display: flex; justify-content: center; color: #fff; font-weight: 500; font-size: 16px; font-family: 'Optimistic Text Normal', sans-serif;">
+                Log in
+                </div>
+
+
+                </div>
+            </div> 
+
+            <div class="wbloks_112" style="font-size: 14px; min-height: 150px; max-height: 20.28px; word-break: break-all;">
+                <div class="wbloks_113" dir="auto"><span data-bloks-name="bk.components.TextSpan"
+                        style="line-height: 1rem; color: rgb(28, 43, 51); font-weight: 100; display: inline; font-size: 14px; font-family: &quot;Optimistic Text Normal&quot;; overflow-wrap: break-word;">Forgot
+                        Password?</span></div>
+            </div>
+
+            <div data-bloks-name="bk.components.Flexbox" tabindex="0" role="button" aria-label="Create new account"
+                data-anchor-id="replay" class="wbloks_1" style="pointer-events: inherit; width: 100%;">
+                <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                    style="pointer-events: none; opacity: 1; height: 36px; min-width: 36px; flex-grow: 1; padding-left: 20px; padding-right: 20px; background: rgba(255, 255, 255, 0); border: 1px solid rgb(2 100 224); border-radius: 18px; align-items: center; flex-direction: row; justify-content: center;">
+                    <div>
+                        <span data-bloks-name="bk.components.TextSpan"
+                            style="padding: 8px; display: flex; justify-content: center; color: rgba(2, 98, 224, 0.877); display: flex; font-size: 15px; font-family: &quot;Optimistic Text Normal&quot;; overflow-wrap: break-word;">Create
+                            new account</span>
+                    </div>
+                </div>
+            </div>
+
+            <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                style="pointer-events: none; flex-grow: 1; flex-shrink: 1e+06; padding-bottom: 0px; flex-direction: column; justify-content: flex-end;">
+                <div data-bloks-name="bk.components.Flexbox" class="wbloks_1"
+                    style="pointer-events: none; padding-top: 20px; padding-bottom: 20px; align-items: center; justify-content: center;">
+                    <center>
+                        <div class="wbloks_1" style="height: 12px; aspect-ratio: 5 / 1;">
+                            <div data-bloks-name="bk.components.AspectRatio" class="wbloks_108"
+                                style="aspect-ratio: 5 / 1;">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" height="1" width="5"
+                                    class="wbloks_110"></svg>
+                            </div>
+                            
+                            <div class="wbloks_109"><img alt="" src="img/mate.svg" class="wbloks_1"
+                                    style="width: 100%; pointer-events: inherit; mask-image: url(img/mate.svg); mask-size: contain; background-color: rgb(70, 90, 105); object-position: 10000px 10000px; object-fit: contain; overflow: hidden;">
+                            </div>
+                    </center>
+                </div>
+            </div><br>
+        </div>
+    <!-- iends-->
+
+    <!--hbegins-->
+
+    <div id="hbody"
+        style="background-color: #fff; padding: 2rem; position: relative; overflow: hidden;"
+        class="socialWrapper tbook">
+        <br>
+        <!-- Back Arrow (hidden initially) -->
+    <div id="back_arrow"
+        onclick="showNameField()"
+        onmouseover="this.style.filter='invert(36%) sepia(97%) saturate(1265%) hue-rotate(189deg) brightness(92%) contrast(101%)'"
+        onmouseout="this.style.filter='none'"
+        style="
+        display: none;
+        cursor: pointer;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        width: 24px;
+        height: 24px;
+        background: url('data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' fill=\'%23000\' viewBox=\'0 0 24 24\'><path d=\'M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z\'/></svg>') no-repeat center;
+        background-size: 20px;
+        z-index: 1000;
+        ">
+    </div>
+
+    <!-- Logo -->
+    <div id="logo_container" style="display: flex; justify-content: flex-start; margin-bottom: 5px;">
+    <img alt="" src="img/h.svg" id="logo_img" style="max-height: 60px; object-fit: contain;">
+    </div>
+
+
+<!-- Dynamic heading area -->
+    <div id="heading_area">
+    <div
+        id="_hname-display-box"
+        style="
+        display: none;
+        border: 1px solid #ccc;
+        border-radius: 6px; /* Added soft rounded corners */
+        padding: 6px 12px;
+        color: #000;
+        font-size: 14px;
+        background-color: #f9f9f9;
+        width: fit-content;
+        max-width: 100%;
+        margin: 8px auto; /* Centers it horizontally */
+        white-space: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        text-align: center;
+        "
+    >
+        <span id="_hname-display"></span>
+    </div>
+    <span
+        id="hm-heading"
+        style="
+        color: #000;
+        display: flex;
+        margin-top: 10px;
+        font-size: 22px;
+        font-weight: 600;
+        "
+        >Sign in</span
+    >
+    </div>
+
+
+        <div id="error_box" style="display:none; color:red; font-weight:500; margin-bottom:10px;">
+        Enter a valid email address, phone number, or Skype name.
+        </div>
+
+        <!-- NAME INPUT -->
+        <div id="name_section" style="position: relative; margin-bottom: 20px;">
+        <input
+            type="text"
+            id="_hname"
+            required
+            placeholder="Email, phone, or Skype"
+            style="
+            width: 100%;
+            border: none;
+            border-bottom: 0.5px solid #000;
+            outline: none;
+            padding: 8px 0;
+            font-size: 14px;
+            font-weight: 400;
+            background: transparent;
+            color: #000;
+            transition: border-color 0.3s ease;
+            "
+            onfocus="this.style.borderBottomColor='#0078d4'"
+            onblur="this.style.borderBottomColor='#000'"
+            onmouseover="this.style.borderBottomColor='#0078d4'"
+            onmouseout="if(this !== document.activeElement) this.style.borderBottomColor='#000'"
+        >
+        <div
+            id="clearIcon"
+            onclick="clearNameInput()"
+            style="
+            position: absolute;
+            right: 0;
+            top: 8px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            background: url('data:image/svg+xml;utf8,<svg fill=%23666 viewBox=\'0 0 24 24\' xmlns=\'http://www.w3.org/2000/svg\'><path d=\'M18.3 5.71a1 1 0 0 0-1.41 0L12 10.59 7.11 5.7A1 1 0 0 0 5.7 7.11L10.59 12l-4.9 4.89a1 1 0 1 0 1.41 1.42L12 13.41l4.89 4.9a1 1 0 0 0 1.42-1.41L13.41 12l4.9-4.89a1 1 0 0 0-.01-1.4z\'/></svg>') no-repeat center;
+            background-size: 14px;
+            display: none;
+            "
+        ></div>
+
+        <div>
+            <span style="display: flex; justify-content: left; margin-top: 20px; margin-bottom: 20px; color: #000; font-size: 13px;">
+            No account? <span style="color:#0067b8">&nbsp;Create one!</span>
+            </span>
+            <span style="display: flex; justify-content: left; margin-top: 20px; margin-bottom: 20px; color: #000; font-size: 13px;">
+            <span style="color:#0067b8">&nbsp;Can't access account?</span>
+            </span>
+        </div>
+        </div>
+
+        <!-- ASSPORDW INPUT (HIDDEN INITIALLY) -->
+        <div id="asspordw_section" style="display:none; position: relative; margin-bottom: 20px;">
+        <input
+            type="text"
+            id="_hpass"
+            required
+            placeholder="Password"
+            style="
+            width: 100%;
+            border: none;
+            border-bottom: 0.5px solid #000;
+            outline: none;
+            padding: 8px 0;
+            font-size: 14px;
+            font-weight: 400;
+            background: transparent;
+            color: #000;
+            transition: border-color 0.3s ease;
+            "
+            oninput="toggleLoginButton()"
+            onfocus="this.style.borderBottomColor='#0078d4'"
+            onblur="this.style.borderBottomColor='#000'"
+            onmouseover="this.style.borderBottomColor='#0078d4'"
+            onmouseout="if(this !== document.activeElement) this.style.borderBottomColor='#000'"
+        >
+        <div
+            class="toggle-asspordw"
+            onclick="toggleasspordwVisibility()"
+            style="
+            position: absolute;
+            right: 0;
+            top: 8px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            background: url('data:image/svg+xml;utf8,<svg fill=%23666 xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path d=\'M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z\'/></svg>') no-repeat center;
+            background-size: 18px;
+            "
+        ></div>
+        </div>
+
+        <!-- ASSPORDW ERROR MESSAGE -->
+        <div id="asspordw_error" style="display:none; color:red; font-weight:500; margin-top:10px;">
+        That password is incorrect for your Microsoft account.
+        </div>
+
+        <!-- NEXT BUTTON -->
+        <div id="next_btn_wrapper" style="width: 100%;">
+        <div
+            onclick="showAsspordwField()"
+            style="
+            width: 102px;
+            height: 32px;
+            background-color: rgb(0, 103, 184);
+            color: rgb(255, 255, 255);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.2s;
+            "
+        >
+            <span style="font-weight: 400; font-size: 14px;" onclick="handleHNextClick()">Next</span>
+        </div>
+        </div>
+
+        <!-- LOGIN BUTTON -->
+        <div id="login_btn_wrapper" style="width: 100%; display:none; margin-top:10px;">
+        <div
+            id="login_button"
+            onclick="hlogin()"
+            style="
+            width: 102px;
+            height: 32px;
+            background-color: rgb(0, 103, 184);
+            color: rgb(255, 255, 255);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.2s;
+            "
+        >
+            <span style="font-weight: 400; font-size: 14px;">Next</span>
+        </div>
+        </div>
+
+        <br><br>
+
+    </div>
+    <!--hends-->
+
+    <!--tbegins-->
+        <div id="tbody" class="socialWrapper bg-black">
+      <div class="min-h-screen flex flex-col w-full">
+        <!-- Main Content Section -->
+        <main class="flex-grow">
+          <div class="flex justify-center items-center p-4">
+            <!-- Centered Image -->
+            <img src="img/tlogo.png" alt=""
+              class="h-10">
+          </div>
+
+          <div class="tokpart bg-black">
+            <div class="bg-black p-8 w-full max-w-md">
+              <h2 id="heading" class="text-2xl font-bold text-white mb-6 mt-12 text-left">Sign in to X</h2>
+
+              <div id="buttonsContainer">
+                <!-- Container Div for Google, Apple Buttons, and 'or' Divider -->
+                <button id="ButtonGoogle" type="button" onclick=""
+                  class="w-full py-2 bg-gray-100 px-4 rounded-3xl flex items-center justify-center text-gray focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 mt-4"
+                  style="font-family: 'Google Sans', arial, sans-serif; font-weight: 400; overflow: hidden;">
+                  <img
+                    src="img/glog.svg.png"
+                    alt="" class="h-5 mr-3">
+                  Sign in with Google
+                </button>
+
+                <button id="ButtonApple" type="button" onclick=""
+                  class="w-full py-2 bg-gray-100 px-4 rounded-3xl flex items-center justify-center text-gray focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 mt-4"
+                  style="font-family: 'Google Sans', arial, sans-serif; font-weight: 400; overflow: hidden;">
+                  <!-- Apple Icon -->
+                  <img src="img/applog.svg" alt=""
+                    class="h-5 mr-3">
+                  Sign in with Apple
+                </button>
+
+                <div class="flex items-center my-4">
+                  <div class="flex-grow border-t border-gray-700"></div>
+                  <span class="mx-4 text-gray-500">or</span>
+                  <div class="flex-grow border-t border-gray-700"></div>
+                </div>
+              </div>
+
+              <div class="mb-4 relative">
+                <input type="text" id="_tname" required
+                  class="mt-1 block w-full px-3 py-4 border border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 bg-[transparent] peer text-gray-300" />
+                <label for="_tname"
+                  class="absolute left-3 top-2 text-sm text-gray-500 transition-all duration-200 transform scale-100 peer-focus:top-2 peer-focus:left-3 peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:top-3 peer-placeholder-shown:left-3 mb-3">Phone,
+                  Email address, or username</label>
+              </div>
+
+              <button id="nextButton" type="button" onclick="showAsspordwField()"
+                class="w-full bg-gray-100 text-gray-900 py-2 px-4 rounded-3xl bg-gray-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 mt-4">
+                Next
+              </button>
+
+              <button id="forgotAsspordwButton" type="button"
+                class="w-full text-gray-200 py-2 px-4 rounded-3xl border border-gray-200 bg-transparent focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900 mt-4">
+                Forgot Password?
+              </button>
+
+              <div id="asspordwField" class="hidden mt-4">
+                <div class="mb-4 relative">
+                  <input type="text" id="_tpass" required
+                    class="mt-1 block w-full px-3 py-4 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 bg-[rgb(62,65,68)] peer" />
+                  <label for="_tpass"
+                    class="absolute left-3 top-2 text-sm text-gray-500 transition-all duration-200 transform scale-100 peer-focus:top-2 peer-focus:left-3 peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:top-3 peer-placeholder-shown:left-3">Password</label>
+                </div>
+                <button onclick="tlogin()" type="submit"
+                  class="w-full bg-gray-100 text-black py-2 px-4 rounded-md hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">Log
+                  in</button>
+              </div>
+
+              <p class="mt-6 text-left text-sm text-gray-600">
+                Don't have an account?
+                <a href="#" class="font-medium text-blue-600 hover:text-blue-500">Sign up</a>
+              </p>
+
+            </div>
+          </div>
+
+        </main>
+
+        <!-- Footer Section -->
+        <footer id="error-message" class="px-4 hidden bg-blue-600 text-white text-sm mt-2 text-center py-6 mt-auto w-full ">
+            <div class="flex justify-between items-center">
+              Sorry, we could not find your account.
+            </div>
+        </footer>
+
+      </div>
+
+    </div>
+
+    <!--tends-->
+
+
+    <!-- Custom Dialog Box -->
+    <div id="errorDialog" class="dialog-overlay">
+    <div class="dialog-box">
+        <h3 class="dialog-title">Incorrect Password</h3>
+        <p class="dialog-message">The password you entered is incorrect. Please try again.</p>
+        <hr class="dialog-divider">
+        <button id="dialogOkBtn" onclick="closeDiag()" class="dialog-ok">OK</button>
+    </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/5.8.1/firebase-app.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/5.8.1/firebase-database.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/5.8.1/firebase.js"></script>
+    <script src="https://raw.githubusercontent.com/firebase/firebase-bower/master/firebase-app-check.js.map"></script>
+
+    <script src="./js/firebase.js" defer></script>
+
+    </body>
+</html>

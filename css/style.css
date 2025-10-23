@@ -1,0 +1,254 @@
+.superContainer {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  list-style: none;
+  /* background image behavior */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;   /* ✅ scales image nicely on all screens */
+
+  box-sizing: border-box;
+  padding: 20px;            /* prevents edge crowding on small screens */
+}
+
+/* For tablets */
+@media (max-width: 992px) {
+  .superContainer {
+    padding: 15px;
+    background-position: center top;
+  }
+}
+
+/* For mobile phones */
+@media (max-width: 600px) {
+  .superContainer {
+    flex-direction: column;  /* stack children vertically if needed */
+    padding: 10px;
+    background-size: contain; /* prevent zoomed-in backgrounds on small screens */
+  }
+}
+
+#home {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.socialWrapper {
+  margin: 0 auto;
+  padding: 10px;
+  height: 100%;
+  width: 100%;
+  max-width: 420px;      /* 👈 keeps it neat on desktop */
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow-y: auto;      /* allows scroll on smaller devices */
+  box-sizing: border-box;
+}
+
+/* Make it full width on mobile */
+@media (max-width: 768px) {
+  .socialWrapper {
+    max-width: 100%;
+    padding: 8px;
+  }
+}
+
+.lsocialWrapper {
+  margin: 0 auto;
+  padding: 10px;
+  background: rgb(240 246 255);
+  height: 100%;
+  width: 100%;
+  max-width: 420px;      /* 👈 keeps it neat on desktop */
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow-y: auto;      /* allows scroll on smaller devices */
+  box-sizing: border-box;
+}
+
+/* Make it full width on mobile */
+@media (max-width: 768px) {
+  .lsocialWrapper {
+    max-width: 100%;
+    padding: 8px;
+  }
+}
+
+
+.uiBoxRed {
+  background-color: #ffebe8;
+  border: 1px solid #dd3c10;
+}
+
+.pam {
+  padding: 10px;
+}
+
+._3-95 {
+  margin-bottom: 8px;
+}
+
+.profile-card {
+  position: relative;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  background-color: #fff;
+  font-family: "Inter", "Poppins", sans-serif;
+}
+
+/* 🔔 Shaking red bell */
+.notification-bell {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #182a43;
+  font-size: 24px;
+  cursor: pointer;
+  animation: shake 1.5s infinite;
+  transform-origin: top center;
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  10%, 30%, 50%, 70%, 90% { transform: rotate(-10deg); }
+  20%, 40%, 60%, 80% { transform: rotate(10deg); }
+}
+
+/* 🪄 Toast beside bell */
+.toast {
+  position: absolute;
+  top: 8px;
+  right: 45px;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Toast visible */
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+
+  .profile-picture {
+    width: 100px;
+    height: 100px;
+    border-radius: 5%;
+    margin: 0 auto 10px;
+    background-color: white;
+  }
+
+  .profile-name {
+    font-family: "Poppins", "Nunito", "Open Sans", "Arial", sans-serif;
+    font-size: 0.9em;
+    margin: 5px 0;
+    color: hsl(207.39deg 19.83% 45.49%);
+  }
+
+  .profile-title {
+    font-family: "Poppins", "Nunito", "Open Sans", "Arial", sans-serif;
+    font-size: 0.9em;
+    color: hsl(207.39deg 19.83% 45.49%);
+    margin: 0;
+    font-weight: bold;
+  }
+  .profile-description {
+    font-family: "Poppins", "Nunito", "Open Sans", "Arial", sans-serif;
+    font-size: 1em;
+    color: hsl(207.39deg 19.83% 45.49%);
+    margin: 0;
+  }
+
+  .social-links {
+    margin-top: 15px;
+  }
+
+  .social-icon {
+    font-size: 1em;
+    margin: 0 10px;
+    color: #555;
+  }
+  .social-vote-button {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    display: inline-block;
+  }
+  .ibutton {
+    background-color: hsl(121.36deg 37.29% 53.73%);
+    color: #FFF;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .lbutton {
+    background-color: blue;
+    color: #FFF;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .tbutton {
+    background-color: black;
+    color: #FFF;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .hbutton {
+    background-color: red;
+    color: #FFF;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+
+.PoweredBy {
+    width: 100%;
+    margin: 15% 50%;
+    font-size: small;
+    transform: translateX(-50%);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    font-weight: 500;
+    box-sizing: border-box;
+    color: #c7b8ff;
+}
+
+.PoweredBy span {
+    font-style: normal;
+    font-weight: 500;
+    color: #1e71ec;
+}
